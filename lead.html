@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Property Inquiry</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="leadPage">
+
+<h2>Property Inquiry</h2>
+
+<select id="type">
+<option value="Buy">Buy Property</option>
+<option value="Sell">Sell Property</option>
+<option value="Other">Other Inquiry</option>
+</select>
+
+<input id="name" placeholder="Your Name">
+
+<input id="phone" placeholder="Phone Number">
+
+<input id="budget" placeholder="Budget">
+
+<button onclick="submitLead()">Submit Inquiry</button>
+
+</div>
+
+<script>
+
+function submitLead(){
+
+let leads = JSON.parse(localStorage.getItem("leads")) || [];
+
+leads.push({
+name:document.getElementById("name").value,
+phone:document.getElementById("phone").value,
+property:document.getElementById("type").value,
+budget:document.getElementById("budget").value,
+followup:"",
+status:"New",
+revenue:0,
+source:"Web Form"
+});
+
+localStorage.setItem("leads",JSON.stringify(leads));
+
+alert("Inquiry submitted!");
+
+window.location.href="index.html";
+
+}
+
+</script>
+
+</body>
+</html>

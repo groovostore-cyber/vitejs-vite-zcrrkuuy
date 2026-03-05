@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EstateFlow CRM</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+<h1>EstateFlow Dealer CRM</h1>
+<p>Lead Automation System</p>
+</header>
+
+
+<section class="stats">
+
+<div class="card">
+<h3>Total Leads</h3>
+<p id="totalLeads">0</p>
+</div>
+
+<div class="card">
+<h3>Closed Deals</h3>
+<p id="closedDeals">0</p>
+</div>
+
+<div class="card">
+<h3>Total Revenue</h3>
+<p id="totalRevenue">0</p>
+</div>
+
+</section>
+
+
+<section class="leadForm">
+
+<h2>Add Lead</h2>
+
+<div class="leadGrid">
+
+<input id="name" placeholder="Client Name">
+
+<input id="phone" placeholder="Phone Number">
+
+<input id="property" placeholder="Property Type">
+
+<input id="budget" placeholder="Budget">
+
+<input id="followup" type="date">
+
+<button onclick="addLead()">Save Lead</button>
+
+</div>
+
+</section>
+
+
+
+<section class="pipeline">
+
+<h2>Deal Pipeline</h2>
+
+<div class="pipelineBoard">
+
+<div class="column">
+<h3>New</h3>
+<div id="newColumn"></div>
+</div>
+
+<div class="column">
+<h3>Contacted</h3>
+<div id="contactedColumn"></div>
+</div>
+
+<div class="column">
+<h3>Site Visit</h3>
+<div id="visitColumn"></div>
+</div>
+
+<div class="column">
+<h3>Closed</h3>
+<div id="closedColumn"></div>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="tableSection">
+
+<h2>Lead Database</h2>
+
+<input id="search" placeholder="Search Leads" onkeyup="searchLead()">
+
+<div class="tableContainer">
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Phone</th>
+<th>Property</th>
+<th>Budget</th>
+<th>Follow Up</th>
+<th>Status</th>
+<th>Source</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="leadTable"></tbody>
+
+</table>
+
+</div>
+
+</section>
+
+
+
+<section class="inventory">
+
+<h2>Property Inventory</h2>
+
+<div class="leadGrid">
+
+<input id="pname" placeholder="Property Name">
+
+<input id="plocation" placeholder="Location">
+
+<input id="pprice" placeholder="Price">
+
+<button onclick="addProperty()">Add Property</button>
+
+</div>
+
+<div class="tableContainer">
+
+<table>
+
+<thead>
+<tr>
+<th>Name</th>
+<th>Location</th>
+<th>Price</th>
+</tr>
+</thead>
+
+<tbody id="propertyTable"></tbody>
+
+</table>
+
+</div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

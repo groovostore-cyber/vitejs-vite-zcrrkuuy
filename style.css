@@ -1,0 +1,127 @@
+body{
+  font-family:Arial;
+  margin:0;
+  background:#f3f6fb;
+  }
+  
+  .header{
+  background:#111827;
+  color:white;
+  padding:25px;
+  text-align:center;
+  }
+  
+  .stats{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  padding:20px;
+  }
+  
+  .card{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  text-align:center;
+  }
+  
+  .leadForm{
+  background:white;
+  margin:20px;
+  padding:20px;
+  border-radius:12px;
+  }
+  
+  .leadGrid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:10px;
+  }
+  
+  button{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:6px;
+  cursor:pointer;
+  }
+  
+  .pipeline{
+  margin:20px;
+  }
+  
+  .pipelineBoard{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  }
+  
+  .column{
+  background:white;
+  padding:10px;
+  border-radius:10px;
+  min-height:150px;
+  }
+  
+  .leadCard{
+  background:#f8fafc;
+  padding:10px;
+  margin:8px 0;
+  border-radius:6px;
+  font-size:14px;
+  }
+  
+  .tableSection{
+  background:white;
+  margin:20px;
+  padding:20px;
+  border-radius:12px;
+  }
+  
+  .tableContainer{
+  max-height:300px;
+  overflow:auto;
+  }
+  
+  table{
+  width:100%;
+  border-collapse:collapse;
+  }
+  
+  th,td{
+  padding:10px;
+  border-bottom:1px solid #eee;
+  text-align:center;
+  }
+  
+  .inventory{
+  background:white;
+  margin:20px;
+  padding:20px;
+  border-radius:12px;
+  }
+  
+  .leadPage{
+  max-width:400px;
+  margin:50px auto;
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  }
+  
+  @media(max-width:768px){
+  
+  .pipelineBoard{
+  grid-template-columns:1fr;
+  }
+  
+  .stats{
+  grid-template-columns:1fr;
+  }
+  
+  }
